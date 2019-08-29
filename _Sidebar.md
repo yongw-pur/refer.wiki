@@ -1,5 +1,5 @@
 ## 基础知识
-* [C++基础](https://github.com/yongw-pur/refer/wiki/C-%E5%9F%BA%E7%A1%80%E7%9F%A5%E8%AF%86)
+* [C 基础](https://github.com/yongw-pur/refer/wiki/C-%E5%9F%BA%E7%A1%80%E7%9F%A5%E8%AF%86)
 * [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
 * [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
 * [API Reference](http://onevcat.github.io/Kingfisher/)
