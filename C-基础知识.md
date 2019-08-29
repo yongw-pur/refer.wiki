@@ -8,6 +8,7 @@
 #### extern作用
 
 1. 用在symbol之前（函数和变量），声明存在这个变量，但可能不在当前的编译单元内，提示编译器到其他的TU内找。
+
 2. extern “c”进行链接指定，说明声明的symbol具有C-linkage，使用C语言的name mangling来查找symbol
 
 #### volatile作用
